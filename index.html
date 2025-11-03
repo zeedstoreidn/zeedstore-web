@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>ZeedStore | Top Up Game Murah Tidak Ada Biaya Admin</title>
+
+<meta name="description" content="ZeedStore adalah platform topup game termurah dan tanpa admin di Indonesia. Dapatkan diamond ML, FF, WDP, dan banyak lagi dengan harga bersahabat. Bagian resmi ZeedVerse.">
+<meta name="keywords" content="gamer, topup, murah, ml, ff, wdp, codashop, duniagames, zeed, zeedstore, zeedverse">
+<meta name="author" content="ZeedVerse">
+
+<!-- Open Graph -->
+<meta property="og:title" content="ZeedStore | Top Up Game Murah & Cepat untuk Gamer Indonesia">
+<meta property="og:description" content="Topup game favoritmu seperti ML, FF, dan WDP di ZeedStore. Murah, cepat, dan terpercaya.">
+<meta property="og:image" content="https://example.com/zeedverselogo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zeedstore.id">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZeedStore | Top Up Game Murah & Cepat">
+<meta name="twitter:description" content="Topup game murah ML, FF, WDP hanya di ZeedStore — powered by ZeedVerse.">
+<meta name="twitter:image" content="https://example.com/zeedverselogo.png">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body{
+    height:100%;
+    background:#071022;
+    font-family: Inter, system-ui, sans-serif;
+    color:#cfefff;
+    scroll-behavior:smooth;
+  }
+
+  /* ====== Animated Cyber Blue Gradient ====== */
+  .gradient-layer{
+    position:fixed;
+    inset:-20%;
+    background:linear-gradient(120deg,#083759 0%,#2451b2 40%,#0ea5e9 100%);
+    filter:saturate(1.1) contrast(0.95);
+    animation:gradientMove 18s linear infinite;
+    z-index:-2;
+  }
+  @keyframes gradientMove{
+    0%{transform:translate3d(-5%,-3%,0) scale(1.02) rotate(0deg)}
+    25%{transform:translate3d(6%,-2%,0) scale(1.03) rotate(0.25deg)}
+    50%{transform:translate3d(4%,6%,0) scale(1.01) rotate(-0.25deg)}
+    75%{transform:translate3d(-6%,4%,0) scale(1.02) rotate(0.15deg)}
+    100%{transform:translate3d(-5%,-3%,0) scale(1.02) rotate(0deg)}
+  }
+
+  canvas#bg-particles{
+    position:fixed; inset:0; width:100%; height:100%; display:block;
+    z-index:-1; pointer-events:none;
+  }
+
+  /* ====== NAVBAR ====== */
+  nav{
+    position:fixed;
+    top:0; left:0;
+    width:100%;
+    background:rgba(0,0,0,0.4);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:15px 0;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+    z-index:10;
+  }
+  nav a{
+    color:#cfefff;
+    text-decoration:none;
+    font-weight:600;
+    transition:color .3s;
+  }
+  nav a:hover{
+    color:#0ea5e9;
+  }
+
+  main section{
+    min-height:100vh;
+    padding:120px 20px 40px 20px;
+    text-align:center;
+  }
+
+  .produkpng {
+    border-radius: 20px;
+    box-shadow: 7px 7px 7px black;
+  }
+
+  .layananpng {
+    border-radius: 20px;
+    box-shadow: 7px 7px 7px black; 
+  }
+
+  .about {
+    border-radius: 10px;
+    box-shadow: 7px 7px 7px black;
+  }
+
+  .thanks {
+    border-radius: 20px;
+    box-shadow: 7px 7px 7px black;
+    margin-top: 200px;
+  }
+
+  h1,h2,h3{margin:10px 0;}
+  h1{font-size:48px;}
+  h2{font-size:32px;}
+
+  img{
+    width:320px;
+    max-width:90%;
+    margin:40px auto;
+    display:block;
+  }
+  .gradient-text{
+    color: white;
+  }
+  p{
+    max-width:600px;
+    margin:20px auto;
+    font-size:16px;
+    opacity:0.85;
+  }
+
+  .chat-icon {
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+  .chat-icon img {
+   width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+  footer{
+    padding:20px;
+    text-align:center;
+    background:rgba(0,0,0,0.3);
+    font-size:14px;
+    color:#a9dfff;
+  }
+</style>
+</head>
+<body>
+  <div class="gradient-layer" aria-hidden="true"></div>
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+
+  <header>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda">
+      <h1>ZeedStore</h1>
+      <img src="./zeedverselogo.png" alt="Logo ZeedVerse dan ZeedStore" title="ZeedVerse - Platform Topup Digital" />
+      <h3 class="gradient-text">Top Up Game Murah & Terpercaya</h3>
+      <p>ZeedStore adalah platform digital dari <strong>ZeedVerse</strong> yang menyediakan layanan <em>topup game murah</em> untuk gamer Indonesia.  
+      Dapatkan diamond Mobile Legends (ML), Free Fire (FF), WDP, dan banyak lagi — dengan transaksi cepat, aman, dan transparan.</p>
+    </section>
+
+    <section id="produk">
+      <h2>Produk & Layanan</h2>
+      <p>Kami menyediakan topup untuk berbagai game populer seperti <strong>Mobile Legends</strong>, <strong>Free Fire</strong>, dan <strong>Roblox</strong>.  
+      ZeedStore menggunakan bot otomatisasi yang pastinya lebih <strong>Cepat</strong> dan <strong>Aktif 24 Jam</strong> untuk memastikan kenyamanan saat bertransaksi dan layanan selalu aktif 24 jam.</p>
+      <img class="produkpng" src="Produk.png" alt="Produk-img" title="produk zeedstore"/>
+      <h3>Cooming Soon untuk SC bot topup</h3>
+      <img class="layananpng" src="layanan.png" alt="layanan-img" title="layanan zeedstore"/>
+      <h3>Menyediakan berbagai macam produk</h3>
+    </section>
+
+    <section id="tentang">
+      <h2>Tentang ZeedStore</h2>
+      <p>ZeedStore merupakan bagian dari ekosistem <strong>ZeedVerse</strong> — perusahaan digital yang berfokus pada solusi untuk gamer dan komunitas online.  
+      Kami berkomitmen untuk memfasilitasi para gamer <strong>Tanah Air</strong> dan menghadirkan pengalaman topup terbaik dengan sistem yang cepat, harga murah, dan dukungan pelanggan yang responsif.</p>
+      <img class="about" src="about.png" alt="about-img" title="zeedstore"/>
+    </section>
+
+    <section id="kontak">
+      <h2>Hubungi Kami</h2>
+      <p>Ingin kerja sama atau ada pertanyaan? Hubungi tim ZeedStore melalui email: <a href="mailto:admin@zeed.my.id" style="color:#0ea5e9;">admin@zeed.my.id</a>  
+      atau kunjungi <a href="https://chat.whatsapp.com/Hub148bROJQJfOXWPsffyZ" target="_blank" rel="noopener" class="external-link">ZeedStore</a> untuk informasi lebih lanjut.</p>
+      <img class="thanks" src="thanks.png" alt="thanks-img" title="thanks"/>
+    </section>
+  </main>
+
+  <a href="https://wa.me/6289531753423" class="chat-icon" target="_blank" rel="noopener">
+    <img src="wa.png" alt="Chat WhatsApp" />
+  </a>
+
+  <footer>
+    <p>© 2025 ZeedStore — Powered by ZeedVerse. Semua hak cipta dilindungi.</p>
+  </footer>
+
+<script>
+  function toggleChat() {
+    const chatBox = document.getElementById("chatBox");
+    chatBox.style.display = chatBox.style.display === "none" ? "block" : "none";
+  }
+
+</script>
+
+  <script>
+  (function(){
+    const canvas=document.getElementById('bg-particles');
+    if(!canvas)return;
+    const ctx=canvas.getContext('2d');
+    let w=0,h=0,particles=[];
+    const DPR=Math.min(window.devicePixelRatio||1,2);
+    function resize(){w=innerWidth;h=innerHeight;canvas.width=w*DPR;canvas.height=h*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);initParticles();}
+    function rand(a,b){return Math.random()*(b-a)+a;}
+    function initParticles(){const area=w*h;const count=Math.round(Math.max(8,Math.min(120,area/22000)));particles=[];
+      for(let i=0;i<count;i++){particles.push({x:Math.random()*w,y:Math.random()*h,vx:rand(-0.03,0.03)*(w/1000),vy:rand(-0.02,0.02)*(h/1000),r:rand(0.6,2.2),alpha:rand(0.08,0.4)});} }
+    let last=performance.now();
+    function frame(now){const dt=Math.min(60,now-last)/16.67;last=now;ctx.clearRect(0,0,w,h);
+      for(let p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;
+        if(p.x<-10)p.x=w+10;if(p.x>w+10)p.x=-10;if(p.y<-10)p.y=h+10;if(p.y>h+10)p.y=-10;
+        const t=(Math.sin((p.x+p.y+now*0.0003)*0.002)+1)/2;
+        const r=Math.round(8+t*36),g=Math.round(40+t*120),b=Math.round(80+t*160);
+        ctx.beginPath();ctx.fillStyle=`rgba(${r},${g},${b},${p.alpha})`;ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();}
+      requestAnimationFrame(frame);}
+    window.addEventListener('resize',resize);resize();requestAnimationFrame(frame);
+  })();
+  </script>
+</body>
+</html>
